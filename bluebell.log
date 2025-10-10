@@ -1,0 +1,682 @@
+2025-09-05T21:15:17.012+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-05T21:17:18.832+0800	INFO	bluebell/main.go:74	Shutdown Server ...
+2025-09-05T21:17:18.832+0800	INFO	bluebell/main.go:82	Server exiting
+2025-09-06T23:55:26.277+0800	DEBUG	bluebell/main.go:40	logger初始化成功！
+2025-09-06T23:57:14.811+0800	DEBUG	bluebell/main.go:40	logger初始化成功！
+2025-09-07T00:19:29.900+0800	DEBUG	bluebell/main.go:40	logger初始化成功！
+2025-09-07T00:20:58.348+0800	INFO	bluebell/main.go:82	Shutdown Server ...
+2025-09-07T00:20:58.348+0800	INFO	bluebell/main.go:90	Server exiting
+2025-09-07T00:21:02.403+0800	DEBUG	bluebell/main.go:40	logger初始化成功！
+2025-09-07T00:21:07.097+0800	INFO	bluebell/main.go:82	Shutdown Server ...
+2025-09-07T00:21:07.098+0800	INFO	bluebell/main.go:90	Server exiting
+2025-09-07T00:24:03.428+0800	DEBUG	bluebell/main.go:45	logger初始化成功！
+2025-09-07T00:24:08.878+0800	INFO	bluebell/main.go:87	Shutdown Server ...
+2025-09-07T00:24:08.878+0800	INFO	bluebell/main.go:95	Server exiting
+2025-09-07T18:36:51.787+0800	DEBUG	bluebell/main.go:46	logger初始化成功！
+2025-09-07T18:37:03.445+0800	INFO	bluebell/main.go:88	Shutdown Server ...
+2025-09-07T18:37:03.445+0800	INFO	bluebell/main.go:96	Server exiting
+2025-09-07T18:51:46.117+0800	DEBUG	bluebell/main.go:46	logger初始化成功！
+2025-09-07T18:57:51.905+0800	INFO	bluebell/main.go:88	Shutdown Server ...
+2025-09-07T18:57:51.906+0800	INFO	bluebell/main.go:96	Server exiting
+2025-09-07T21:57:51.264+0800	DEBUG	bluebell/main.go:45	logger初始化成功！
+2025-09-07T22:02:12.493+0800	INFO	logger/logger.go:65	/ping	{"status": 200, "method": "GET", "path": "/ping", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0", "errors": "", "cost": 0}
+2025-09-07T22:02:12.559+0800	INFO	logger/logger.go:65	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0", "errors": "", "cost": 0}
+2025-09-07T22:02:33.739+0800	INFO	logger/logger.go:65	/signup	{"status": 404, "method": "GET", "path": "/signup", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0", "errors": "", "cost": 0}
+2025-09-07T22:02:33.795+0800	INFO	logger/logger.go:65	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0", "errors": "", "cost": 0}
+2025-09-07T22:03:06.832+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-07T22:10:08.076+0800	INFO	bluebell/main.go:87	Shutdown Server ...
+2025-09-07T22:10:08.076+0800	INFO	bluebell/main.go:95	Server exiting
+2025-09-07T22:10:32.085+0800	DEBUG	bluebell/main.go:45	logger初始化成功！
+2025-09-07T22:10:48.158+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-07T22:10:48.158+0800	ERROR	controller/user.go:27	SignUp参数错误
+2025-09-07T22:11:09.704+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-07T22:11:09.704+0800	ERROR	controller/user.go:18	SignUp参数错误	{"error": "json: cannot unmarshal number into Go struct field ParamSignUp.password of type string"}
+2025-09-07T22:11:23.239+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-07T22:11:43.771+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-07T22:11:43.771+0800	ERROR	controller/user.go:18	SignUp参数错误	{"error": "invalid character ',' looking for beginning of value"}
+2025-09-07T22:11:52.990+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-07T22:11:52.990+0800	ERROR	controller/user.go:27	SignUp参数错误
+2025-09-07T22:11:59.949+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-07T23:30:58.575+0800	INFO	bluebell/main.go:87	Shutdown Server ...
+2025-09-07T23:30:58.575+0800	INFO	bluebell/main.go:95	Server exiting
+2025-09-08T16:44:59.609+0800	DEBUG	bluebell/main.go:45	logger初始化成功！
+2025-09-08T16:47:16.216+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T16:47:24.433+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T16:47:24.433+0800	ERROR	controller/user.go:18	SignUp参数错误	{"error": "invalid character '}' looking for beginning of object key string"}
+2025-09-08T16:47:29.485+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T16:47:29.485+0800	ERROR	controller/user.go:18	SignUp参数错误	{"error": "Key: 'ParamSignUp.RePassword' Error:Field validation for 'RePassword' failed on the 'required' tag"}
+2025-09-08T16:47:33.569+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T16:47:33.569+0800	ERROR	controller/user.go:18	SignUp参数错误	{"error": "Key: 'ParamSignUp.RePassword' Error:Field validation for 'RePassword' failed on the 'required' tag"}
+2025-09-08T16:47:45.983+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T16:50:37.972+0800	INFO	bluebell/main.go:87	Shutdown Server ...
+2025-09-08T16:50:37.972+0800	INFO	bluebell/main.go:95	Server exiting
+2025-09-08T16:50:53.881+0800	DEBUG	bluebell/main.go:45	logger初始化成功！
+2025-09-08T16:51:08.307+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T16:51:08.308+0800	ERROR	controller/user.go:18	SignUp参数错误	{"error": "Key: 'ParamSignUp.RePassword' Error:Field validation for 'RePassword' failed on the 'required' tag"}
+2025-09-08T16:51:39.179+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T17:14:21.484+0800	INFO	bluebell/main.go:87	Shutdown Server ...
+2025-09-08T17:14:21.485+0800	INFO	bluebell/main.go:95	Server exiting
+2025-09-08T17:17:45.844+0800	DEBUG	bluebell/main.go:38	logger初始化成功！
+2025-09-08T17:17:55.211+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T17:18:00.280+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T17:18:04.534+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T17:18:19.030+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T17:18:19.030+0800	ERROR	controller/user.go:18	SignUp参数错误	{"error": "Key: 'ParamSignUp.RePassword' Error:Field validation for 'RePassword' failed on the 'required' tag"}
+2025-09-08T17:18:23.614+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T21:55:35.534+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-08T22:01:34.928+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-08T22:02:01.464+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:02:08.067+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:02:08.067+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.RePassword' Error:Field validation for 'RePassword' failed on the 'required' tag"}
+2025-09-08T22:02:16.400+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:21:54.105+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-08T22:22:22.365+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:22:22.366+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'required' tag"}
+2025-09-08T22:22:28.822+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:39:26.552+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:39:26.552+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'required' tag"}
+2025-09-08T22:43:53.229+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-08T22:44:02.977+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:44:12.690+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:44:12.690+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'required' tag"}
+2025-09-08T22:47:04.889+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-08T22:47:11.988+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:47:19.215+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:47:19.215+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'eqfield' tag"}
+2025-09-08T22:47:27.299+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:59:09.669+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-08T22:59:16.968+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:59:23.843+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-08T22:59:23.843+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'required' tag\nKey: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'eqfield' tag"}
+2025-09-10T03:49:50.717+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-10T03:52:50.151+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-10T04:20:28.786+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-10T04:22:04.912+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:26:03.961+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-10T04:26:12.885+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:26:14.101+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:30:01.824+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-10T04:30:09.468+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:30:15.333+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:30:19.888+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:30:19.888+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'eqfield' tag\nKey: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'eqfield' tag"}
+2025-09-10T04:30:26.854+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:39:13.449+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-10T04:39:22.283+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:48:30.781+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-10T04:48:40.630+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:49:37.398+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:49:46.466+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:50:09.074+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:50:09.074+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.username' Error:Field validation for 'username' failed on the 'required' tag"}
+2025-09-10T04:50:19.795+0800	INFO	logger/logger.go:65	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.45.0", "errors": "", "cost": 0}
+2025-09-10T04:50:19.795+0800	ERROR	controller/user.go:19	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'eqfield' tag\nKey: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'eqfield' tag"}
+2025-09-11T11:24:29.898+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-11T11:25:07.176+0800	INFO	logger/logger.go:75	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-11T11:28:15.153+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-11T11:29:23.189+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-11T11:41:09.628+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-12T19:21:18.864+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-12T19:21:38.547+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-12T19:22:05.261+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-12T19:22:05.266+0800	ERROR	controller/user.go:75	logic.Login()失败	{"error": "用户不存在！"}
+2025-09-12T19:22:34.822+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-13T16:32:06.740+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-13T16:32:52.298+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-15T11:38:41.530+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-15T11:39:02.473+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-17T15:23:22.853+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T15:24:16.590+0800	INFO	logger/logger.go:75	/signup	{"status": 404, "method": "GET", "path": "/signup", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:24:16.678+0800	INFO	logger/logger.go:75	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:28:10.678+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:28:13.941+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:28:19.222+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:28:21.145+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:43.791+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:44.309+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:44.805+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:44.991+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:45.068+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:45.664+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:46.286+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:46.534+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:29:46.550+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:30:03.546+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:30:04.462+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:30:04.677+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:30:08.041+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:30:08.772+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:01.480+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:02.520+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:02.718+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:03.257+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:03.489+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:03.521+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:03.944+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:05.005+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:05.185+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:05.472+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:06.167+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:26.307+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:27.367+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:27.590+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:28.170+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:28.703+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:28.970+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:29.969+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:30.506+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:30.740+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:30.770+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:31.189+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:31.957+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T15:37:32.205+0800	INFO	logger/logger.go:75	/api/v1/signup	{"status": 404, "method": "POST", "path": "/api/v1/signup", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T16:52:19.246+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T16:53:00.134+0800	INFO	logger/logger.go:75	/login	{"status": 404, "method": "GET", "path": "/login", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T16:53:00.218+0800	INFO	logger/logger.go:75	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T16:53:52.632+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T16:53:52.667+0800	INFO	logger/logger.go:75	/login	{"status": 404, "method": "GET", "path": "/login", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T16:53:52.726+0800	INFO	logger/logger.go:75	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T16:54:02.520+0800	INFO	logger/logger.go:75	/ping	{"status": 200, "method": "GET", "path": "/ping", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T16:54:02.585+0800	INFO	logger/logger.go:75	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:03:52.253+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T17:04:25.066+0800	INFO	logger/logger.go:75	/ping	{"status": 200, "method": "GET", "path": "/ping", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:04:25.148+0800	INFO	logger/logger.go:75	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:15:51.510+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T17:16:26.452+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:27.641+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:28.829+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:29.364+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:29.819+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:30.329+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:30.534+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:44.727+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:50.164+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:50.165+0800	ERROR	controller/user.go:66	logic.Login()失败	{"username": "aaa", "error": "密码错误"}
+2025-09-17T17:16:50.415+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:50.416+0800	ERROR	controller/user.go:66	logic.Login()失败	{"username": "aaa", "error": "密码错误"}
+2025-09-17T17:16:50.597+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:50.598+0800	ERROR	controller/user.go:66	logic.Login()失败	{"username": "aaa", "error": "密码错误"}
+2025-09-17T17:16:50.779+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:16:50.780+0800	ERROR	controller/user.go:66	logic.Login()失败	{"username": "aaa", "error": "密码错误"}
+2025-09-17T17:18:26.422+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:18:26.422+0800	ERROR	controller/user.go:51	Login参数错误	{"error": "Key: 'ParamLogin.username' Error:Field validation for 'username' failed on the 'required' tag\nKey: 'ParamLogin.password' Error:Field validation for 'password' failed on the 'required' tag"}
+2025-09-17T17:19:00.815+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:19:00.816+0800	ERROR	controller/user.go:66	logic.Login()失败	{"username": "aaa", "error": "密码错误"}
+2025-09-17T17:19:10.848+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:25:54.531+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T17:26:06.024+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T17:26:29.060+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:27:35.604+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:39:11.362+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:39:11.706+0800	INFO	logger/logger.go:75	/posts2	{"status": 404, "method": "GET", "path": "/posts2", "query": "page=1&order=time", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:41:53.683+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:42:42.987+0800	INFO	logger/logger.go:75	/post	{"status": 404, "method": "POST", "path": "/post", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:42:45.134+0800	INFO	logger/logger.go:75	/post	{"status": 404, "method": "POST", "path": "/post", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:42:51.154+0800	INFO	logger/logger.go:75	/post	{"status": 404, "method": "POST", "path": "/post", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:42:55.814+0800	INFO	logger/logger.go:75	/post	{"status": 404, "method": "POST", "path": "/post", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:42:58.718+0800	INFO	logger/logger.go:75	/posts2	{"status": 404, "method": "GET", "path": "/posts2", "query": "page=1&order=time", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:43:31.555+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:43:41.622+0800	INFO	logger/logger.go:75	/post	{"status": 404, "method": "POST", "path": "/post", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:53:40.262+0800	INFO	logger/logger.go:75	/login	{"status": 404, "method": "GET", "path": "/login", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:53:40.346+0800	INFO	logger/logger.go:75	/favicon.ico	{"status": 404, "method": "GET", "path": "/favicon.ico", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-17T17:55:23.846+0800	INFO	logger/logger.go:75	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-17T17:55:23.846+0800	ERROR	controller/user.go:20	SignUp参数错误	{"error": "Key: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'required' tag\nKey: 'ParamSignUp.re_password' Error:Field validation for 're_password' failed on the 'eqfield' tag"}
+2025-09-17T17:56:41.040+0800	INFO	logger/logger.go:75	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-17T17:56:41.045+0800	ERROR	controller/user.go:35	logic.SignUp失败	{"error": "用户已经存在"}
+2025-09-17T17:57:25.106+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-17T17:57:35.573+0800	INFO	logger/logger.go:75	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-17T17:57:43.437+0800	INFO	logger/logger.go:75	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-17T17:57:50.177+0800	INFO	logger/logger.go:75	/signup	{"status": 200, "method": "POST", "path": "/signup", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.0", "errors": "", "cost": 0}
+2025-09-18T09:02:47.312+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:02:47.420+0800	INFO	logger/logger.go:75	/login	{"status": 200, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T09:02:47.481+0800	INFO	logger/logger.go:75	/posts2	{"status": 404, "method": "GET", "path": "/posts2", "query": "page=1&order=time", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T09:02:55.680+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T09:03:09.887+0800	INFO	logger/logger.go:75	/post	{"status": 404, "method": "POST", "path": "/post", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T09:05:52.111+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:06:03.463+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:06:09.392+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:07:29.690+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:07:48.969+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:07:55.128+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:08:06.982+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:08:17.687+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:08:24.013+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:10:54.229+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:11:05.434+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:11:12.178+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:11:15.365+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:11:25.519+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:11:29.842+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:12:35.404+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:12:53.252+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:15:18.586+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:17:22.570+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:17:50.738+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:18:04.387+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:18:10.233+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:18:49.073+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:19:03.847+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:19:14.480+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:20:24.845+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:20:37.643+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:20:49.721+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:21:07.141+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:21:27.544+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:22:59.566+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:23:17.493+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:24:00.608+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:24:04.788+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:24:27.716+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:26:48.138+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:27:00.480+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:27:09.220+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:27:30.381+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:27:48.131+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:28:05.197+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:31:06.722+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:36:30.955+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:38:41.072+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:39:11.637+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:39:28.941+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:39:43.464+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:40:52.586+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:43:58.500+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:44:03.260+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:44:08.582+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:44:39.024+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:45:44.550+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:47:05.761+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:47:46.816+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:48:28.434+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:49:11.790+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:49:18.453+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:49:22.284+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:49:29.064+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:49:49.472+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:49:51.352+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:50:33.694+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:51:20.722+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:52:16.084+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:55:09.986+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:56:23.276+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:57:38.799+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:57:57.118+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T09:58:14.702+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:08:32.362+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T10:08:36.140+0800	INFO	logger/logger.go:75	/posts2	{"status": 404, "method": "GET", "path": "/posts2", "query": "page=1&order=time", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T10:08:39.541+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T10:11:30.420+0800	INFO	logger/logger.go:75	/api/v1/community	{"status": 200, "method": "GET", "path": "/api/v1/community", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:12:08.034+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:12:21.619+0800	INFO	logger/logger.go:75	/api/v1/community	{"status": 200, "method": "GET", "path": "/api/v1/community", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:13:25.389+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:13:55.121+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "GET", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:14:13.752+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 404, "method": "GET", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:15:12.803+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:17:16.280+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:19:14.849+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:19:23.656+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:19:35.499+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:20:44.405+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:21:00.515+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:22:17.267+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:22:25.784+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:22:53.467+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:25:29.695+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:25:39.902+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:25:58.532+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-18T10:26:07.902+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:27:18.796+0800	INFO	logger/logger.go:75	/login	{"status": 404, "method": "POST", "path": "/login", "query": "", "ip": "127.0.0.1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:27:25.497+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:28:09.246+0800	INFO	logger/logger.go:75	/api/v1/community	{"status": 200, "method": "GET", "path": "/api/v1/community", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-18T10:28:53.345+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T10:29:00.876+0800	INFO	logger/logger.go:75	/posts2	{"status": 404, "method": "GET", "path": "/posts2", "query": "page=1&order=time", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-18T10:29:06.949+0800	INFO	logger/logger.go:75	/posts2	{"status": 404, "method": "GET", "path": "/posts2", "query": "page=1&order=time", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-19T15:47:41.332+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-19T15:47:42.845+0800	INFO	logger/logger.go:75	/api/v1/community/1	{"status": 200, "method": "GET", "path": "/api/v1/community/1", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-19T15:47:54.697+0800	INFO	logger/logger.go:75	/api/v1/community/3	{"status": 200, "method": "GET", "path": "/api/v1/community/3", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T15:10:07.445+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T15:10:23.303+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-20T15:11:00.541+0800	INFO	logger/logger.go:75	/community	{"status": 404, "method": "GET", "path": "/community", "query": "", "ip": "127.0.0.1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0", "errors": "", "cost": 0}
+2025-09-20T16:47:22.779+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:47:40.703+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:53:22.326+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:55:38.432+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:55:59.635+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:56:25.342+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:56:37.597+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:57:45.279+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:58:55.711+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:59:07.827+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T16:59:36.810+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:01:50.769+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:01:58.543+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:03:49.026+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:05:09.635+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:06:04.851+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:07:23.960+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:08:15.571+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:08:50.115+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:09:48.870+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:10:37.352+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:10:51.490+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:12:39.166+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:13:28.481+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:14:41.296+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:15:13.986+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:15:23.090+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:15:28.559+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:15:32.731+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:15:39.831+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:16:03.879+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:16:19.894+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:18:21.603+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:20:56.476+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:25:19.517+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:25:28.549+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:25:46.889+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:28:47.113+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:35:14.825+0800	INFO	logger/logger.go:75	/api/v1/community/3	{"status": 200, "method": "GET", "path": "/api/v1/community/3", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:37:39.582+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:39:25.282+0800	INFO	logger/logger.go:75	/api/v1/community/3	{"status": 200, "method": "GET", "path": "/api/v1/community/3", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:41:16.216+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:43:42.549+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:49:26.828+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:50:36.718+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:54:54.634+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:57:26.735+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T17:59:17.599+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T17:59:18.002+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T18:01:09.501+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:02:14.091+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:02:25.085+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T18:02:25.085+0800	DEBUG	controller/post.go:14	ShouldBindJSON err	{"error": "json: cannot unmarshal string into Go struct field Post.community_id of type int64"}
+2025-09-20T18:05:00.061+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T18:05:00.061+0800	DEBUG	controller/post.go:14	ShouldBindJSON err	{"error": "Key: 'Post.author_id' Error:Field validation for 'author_id' failed on the 'required' tag"}
+2025-09-20T18:05:18.945+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:06:20.736+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T18:06:20.736+0800	DEBUG	controller/post.go:14	ShouldBindJSON err	{"error": "Key: 'Post.author_id' Error:Field validation for 'author_id' failed on the 'required' tag"}
+2025-09-20T18:08:33.616+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:08:38.770+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T18:14:01.487+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:14:15.184+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:14:24.422+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:14:26.042+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:14:31.172+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:14:41.685+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:15:12.481+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:15:16.016+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:15:58.888+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:16:17.010+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:17:03.703+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:19:08.739+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:21:51.046+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:22:12.017+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:23:41.160+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:23:48.888+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:23:58.915+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:24:08.698+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:24:18.772+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:24:46.459+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:24:51.587+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:25:00.849+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:27:45.551+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:28:54.000+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:30:22.941+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:31:08.375+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:32:33.266+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:33:34.987+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:35:32.034+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:35:55.283+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:36:10.313+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:36:28.738+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:38:52.736+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:39:09.636+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:40:13.655+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:40:33.515+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:40:47.234+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:41:11.025+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:41:20.620+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:41:45.096+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:42:02.184+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:42:16.053+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:42:28.548+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:45:10.791+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:45:32.778+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:45:40.971+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:45:51.713+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:47:36.050+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:49:52.071+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:50:02.608+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:50:11.211+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:50:32.112+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:50:47.681+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-20T18:54:09.257+0800	INFO	logger/logger.go:75	/api/v1/post/4867484637204480	{"status": 200, "method": "GET", "path": "/api/v1/post/4867484637204480", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-20T18:54:18.198+0800	INFO	logger/logger.go:75	/api/v1/post/4867484637204480	{"status": 200, "method": "GET", "path": "/api/v1/post/4867484637204480", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T16:55:50.088+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T16:56:39.529+0800	INFO	logger/logger.go:75	/api/v1/post/4867484637204480	{"status": 200, "method": "GET", "path": "/api/v1/post/4867484637204480", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T16:57:43.743+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T16:58:13.219+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T16:58:34.831+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T16:58:41.722+0800	INFO	logger/logger.go:75	/api/v1/post/4867484637204480	{"status": 200, "method": "GET", "path": "/api/v1/post/4867484637204480", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:02:13.458+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:02:29.204+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:03:33.960+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:06:24.778+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:08:00.347+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:08:10.100+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:08:14.758+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:08:39.221+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:09:52.147+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:10:33.589+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:11:15.184+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:11:18.537+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:12:09.756+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:13:21.079+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:13:32.871+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:29:07.924+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:29:13.415+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:29:29.863+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:29:51.672+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:30:08.659+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:31:02.872+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:31:11.477+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:32:34.256+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:33:56.269+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:34:19.108+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:35:08.506+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:35:31.930+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:35:50.848+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:36:20.528+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:36:38.382+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:37:19.363+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:37:29.949+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:37:45.649+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:38:01.161+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:39:49.802+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:40:56.104+0800	INFO	logger/logger.go:75	/api/v1/post/	{"status": 200, "method": "GET", "path": "/api/v1/post/", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:42:32.360+0800	INFO	logger/logger.go:75	/api/v1/post/	{"status": 200, "method": "GET", "path": "/api/v1/post/", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:42:47.893+0800	INFO	logger/logger.go:75	/api/v1/post/	{"status": 200, "method": "GET", "path": "/api/v1/post/", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:46:26.786+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:47:21.345+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:47:31.359+0800	INFO	logger/logger.go:75	/api/v1/post/	{"status": 200, "method": "GET", "path": "/api/v1/post/", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:48:48.306+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:48:49.430+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:49:15.699+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:49:20.808+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:49:37.715+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:49:40.756+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:49:45.457+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:50:13.212+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:50:33.957+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:50:37.779+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 404, "method": "GET", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.46.1", "errors": "", "cost": 0}
+2025-09-22T17:51:30.227+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-22T17:53:08.042+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:55:32.168+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:55:41.384+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:55:45.675+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:56:10.477+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:56:20.206+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:56:42.299+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:57:13.325+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:57:23.257+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:57:46.508+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:58:17.178+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:59:24.648+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:59:42.656+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T17:59:47.698+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:00:27.098+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:00:57.816+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:01:02.561+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:03:05.481+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:03:20.189+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:04:08.422+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:04:34.597+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:05:34.103+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:05:53.841+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:06:25.156+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:07:11.001+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:20:01.264+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "size=1", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-22T18:20:12.558+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "size=1&page=2", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-22T18:20:24.692+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "size=1&page=3", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-22T18:20:38.891+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "size=2&page=1", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-22T18:20:49.349+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "size=3&page=1", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-22T18:21:44.424+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:21:57.618+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:22:15.802+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:23:10.837+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:24:53.652+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-22T18:25:08.977+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "size=3&page=1", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-22T18:25:16.328+0800	INFO	logger/logger.go:75	/api/v1/posts/	{"status": 200, "method": "GET", "path": "/api/v1/posts/", "query": "size=1&page=1", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-23T11:38:32.840+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-23T11:43:00.334+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-23T11:45:40.388+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-23T11:45:47.537+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-23T11:47:11.690+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-23T11:47:24.417+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-23T11:47:30.465+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T11:51:23.983+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T11:51:30.337+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T11:52:04.737+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T15:10:08.091+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:43:54.703+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:44:13.103+0800	INFO	logger/logger.go:75	/api/v1/login	{"status": 200, "method": "POST", "path": "/api/v1/login", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T15:51:12.850+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T15:56:37.985+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:56:41.901+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:56:52.600+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:57:03.373+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:57:08.623+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:57:30.965+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:57:40.092+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:57:49.928+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:58:05.581+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T15:58:17.226+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:15.941+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:20.215+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:25.224+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:29.381+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:33.939+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:38.194+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:40.412+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:47.964+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:00:51.723+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:01:02.931+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:01:15.853+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:02:30.148+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:02:50.907+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:03:01.894+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:03:09.451+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:04:17.349+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:07:09.600+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:07:42.472+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:10:04.513+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:10:18.514+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:10:22.545+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:11:49.757+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:11:49.766+0800	ERROR	controller/post.go:27	logic.CreatePost失败	{"error": "WRONGTYPE Operation against a key holding the wrong kind of value"}
+2025-09-25T16:12:18.512+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:12:18.528+0800	ERROR	controller/post.go:27	logic.CreatePost失败	{"error": "WRONGTYPE Operation against a key holding the wrong kind of value"}
+2025-09-25T16:13:56.319+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:14:00.725+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:14:00.735+0800	ERROR	controller/post.go:27	logic.CreatePost失败	{"error": "WRONGTYPE Operation against a key holding the wrong kind of value"}
+2025-09-25T16:17:06.778+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:17:15.324+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:17:28.205+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:17:28.212+0800	ERROR	controller/post.go:27	logic.CreatePost失败	{"error": "WRONGTYPE Operation against a key holding the wrong kind of value"}
+2025-09-25T16:26:38.235+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:26:50.216+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:28:50.842+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:29:22.498+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:36:55.503+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:36:58.447+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:37:23.357+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:41:14.182+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:41:29.479+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:41:32.756+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:41:32.757+0800	ERROR	logger/logger.go:115	Recovery from panic	{"error": "Undefined validation function 'oneof 0 -1 1' on field 'Direction'", "request": "POST /api/v1/vote HTTP/1.1\r\nHost: localhost:8081\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate, br\r\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozNzc3NTcyMzc0NTgxMjQ4LCJ1c2VybmFtZSI6InVzZXJuYW1lIiwiZXhwIjoxNzg5ODk3NzY2LCJpc3MiOiJibHVlYmVsbCJ9.pPqq8DxhQMAorpbYewDOaLIya_iG_zNiE68s4Tm7oCc\r\nConnection: keep-alive\r\nContent-Length: 60\r\nContent-Type: application/json\r\nPostman-Token: 825bbea9-39a7-4051-b8a1-861d37495235\r\nUser-Agent: PostmanRuntime/7.47.1\r\n\r\n", "stack": "goroutine 50 [running]:\nruntime/debug.Stack()\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/debug/stack.go:26 +0x5e\nweb_app/router.SetupRouter.GinRecovery.func3.1()\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:118 +0x4e9\npanic({0x7f1be0?, 0xc000264070?})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/panic.go:792 +0x132\ngithub.com/go-playground/validator/v10.(*Validate).parseFieldTagsRecursive(0xc0001aa2a0, {0x7f08e6?, 0x0?}, {0x7f08c2, 0x9}, {0x0, 0x0}, 0x0)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:299 +0xa28\ngithub.com/go-playground/validator/v10.(*Validate).extractStructCache(0xc0001aa2a0, {0x857580?, 0xc000008a38?, 0x1c85fbf05a0?}, {0x7c39f9, 0xd})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:156 +0x5c5\ngithub.com/go-playground/validator/v10.(*validate).validateStruct(0xc0000ceea0, {0x9b7388, 0xdee160}, {0x7dc040?, 0xc000008a38?, 0x2?}, {0x857580?, 0xc000008a38?, 0xc0006134e0?}, {0x9c21d8, ...}, ...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator.go:38 +0x17c\ngithub.com/go-playground/validator/v10.(*Validate).StructCtx(0xc0001aa2a0, {0x9b7388, 0xdee160}, {0x7dc040, 0xc000008a38?})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:395 +0x430\ngithub.com/go-playground/validator/v10.(*Validate).Struct(...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:368\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).validateStruct(0xda5dc0, {0x7dc040, 0xc000008a38})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:83 +0x4b\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).ValidateStruct(0xda5dc0, {0x7dc040, 0xc000008a38?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:60 +0x13e\ngithub.com/gin-gonic/gin/binding.validate(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/binding.go:121\ngithub.com/gin-gonic/gin/binding.decodeJSON({0x1c864eb8980?, 0xc00007f9c0?}, {0x7dc040, 0xc000008a38})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:55 +0x9c\ngithub.com/gin-gonic/gin/binding.jsonBinding.Bind({}, 0x18?, {0x7dc040?, 0xc000008a38?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:37 +0xd2\ngithub.com/gin-gonic/gin.(*Context).ShouldBindWith(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:752\ngithub.com/gin-gonic/gin.(*Context).ShouldBindJSON(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:712\nweb_app/controller.PostVoteController(0xc00013c100)\n\tE:/code/GoWorks/src/bluebell/controller/vote.go:17 +0x84\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00013c100)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.JWTAuthMiddleware.func4(0xc00013c100)\n\tE:/code/GoWorks/src/bluebell/middlewares/auth.go:38 +0xe5\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00013c100)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.GinRecovery.func3(0xc00013c100?)\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:129 +0x47\ngithub.com/gin-gonic/gin.(*Context).Next(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest(0xc00008ed00, 0xc00013c100)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:644 +0x872\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP(0xc00008ed00, {0x9b6990, 0xc0000001c0}, 0xc00019c000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:600 +0x1aa\nnet/http.serverHandler.ServeHTTP({0x9b4970?}, {0x9b6990?, 0xc0000001c0?}, 0x6?)\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3301 +0x8e\nnet/http.(*conn).serve(0xc00047a000, {0x9b7560, 0xc0002f9470})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:2102 +0x625\ncreated by net/http.(*Server).Serve in goroutine 1\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3454 +0x485\n"}
+2025-09-25T16:41:40.632+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:41:40.632+0800	ERROR	logger/logger.go:115	Recovery from panic	{"error": "Undefined validation function 'oneof 0 -1 1' on field 'Direction'", "request": "POST /api/v1/vote HTTP/1.1\r\nHost: localhost:8081\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate, br\r\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozNzc3NTcyMzc0NTgxMjQ4LCJ1c2VybmFtZSI6InVzZXJuYW1lIiwiZXhwIjoxNzg5ODk3NzY2LCJpc3MiOiJibHVlYmVsbCJ9.pPqq8DxhQMAorpbYewDOaLIya_iG_zNiE68s4Tm7oCc\r\nConnection: keep-alive\r\nContent-Length: 60\r\nContent-Type: application/json\r\nPostman-Token: d3cda175-e930-40ca-b4a2-127cbb0582ed\r\nUser-Agent: PostmanRuntime/7.47.1\r\n\r\n", "stack": "goroutine 50 [running]:\nruntime/debug.Stack()\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/debug/stack.go:26 +0x5e\nweb_app/router.SetupRouter.GinRecovery.func3.1()\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:118 +0x4e9\npanic({0x7f1be0?, 0xc0002642c0?})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/panic.go:792 +0x132\ngithub.com/go-playground/validator/v10.(*Validate).parseFieldTagsRecursive(0xc0001aa2a0, {0x7f08e6?, 0x0?}, {0x7f08c2, 0x9}, {0x0, 0x0}, 0x0)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:299 +0xa28\ngithub.com/go-playground/validator/v10.(*Validate).extractStructCache(0xc0001aa2a0, {0x857580?, 0xc000008b40?, 0x9?}, {0x7c39f9, 0xd})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:156 +0x5c5\ngithub.com/go-playground/validator/v10.(*validate).validateStruct(0xc0000cf200, {0x9b7388, 0xdee160}, {0x7dc040?, 0xc000008b40?, 0x2?}, {0x857580?, 0xc000008b40?, 0xc000613660?}, {0x9c21d8, ...}, ...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator.go:38 +0x17c\ngithub.com/go-playground/validator/v10.(*Validate).StructCtx(0xc0001aa2a0, {0x9b7388, 0xdee160}, {0x7dc040, 0xc000008b40?})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:395 +0x430\ngithub.com/go-playground/validator/v10.(*Validate).Struct(...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:368\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).validateStruct(0xda5dc0, {0x7dc040, 0xc000008b40})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:83 +0x4b\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).ValidateStruct(0xda5dc0, {0x7dc040, 0xc000008b40?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:60 +0x13e\ngithub.com/gin-gonic/gin/binding.validate(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/binding.go:121\ngithub.com/gin-gonic/gin/binding.decodeJSON({0x1c864eb8980?, 0xc00007fb80?}, {0x7dc040, 0xc000008b40})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:55 +0x9c\ngithub.com/gin-gonic/gin/binding.jsonBinding.Bind({}, 0x18?, {0x7dc040?, 0xc000008b40?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:37 +0xd2\ngithub.com/gin-gonic/gin.(*Context).ShouldBindWith(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:752\ngithub.com/gin-gonic/gin.(*Context).ShouldBindJSON(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:712\nweb_app/controller.PostVoteController(0xc00013c100)\n\tE:/code/GoWorks/src/bluebell/controller/vote.go:17 +0x84\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00013c100)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.JWTAuthMiddleware.func4(0xc00013c100)\n\tE:/code/GoWorks/src/bluebell/middlewares/auth.go:38 +0xe5\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00013c100)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.GinRecovery.func3(0xc00013c100?)\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:129 +0x47\ngithub.com/gin-gonic/gin.(*Context).Next(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest(0xc00008ed00, 0xc00013c100)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:644 +0x872\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP(0xc00008ed00, {0x9b6990, 0xc0000002a0}, 0xc0002b88c0)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:600 +0x1aa\nnet/http.serverHandler.ServeHTTP({0x9b4970?}, {0x9b6990?, 0xc0000002a0?}, 0x6?)\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3301 +0x8e\nnet/http.(*conn).serve(0xc00047a000, {0x9b7560, 0xc0002f9470})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:2102 +0x625\ncreated by net/http.(*Server).Serve in goroutine 1\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3454 +0x485\n"}
+2025-09-25T16:41:54.467+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-25T16:41:56.217+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:42:28.207+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-09-25T16:42:28.207+0800	ERROR	logger/logger.go:115	Recovery from panic	{"error": "Undefined validation function 'oneof 0 -1 1' on field 'Direction'", "request": "POST /api/v1/vote HTTP/1.1\r\nHost: localhost:8081\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate, br\r\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozNzc3NTcyMzc0NTgxMjQ4LCJ1c2VybmFtZSI6InVzZXJuYW1lIiwiZXhwIjoxNzg5ODk3NzY2LCJpc3MiOiJibHVlYmVsbCJ9.pPqq8DxhQMAorpbYewDOaLIya_iG_zNiE68s4Tm7oCc\r\nConnection: keep-alive\r\nContent-Length: 62\r\nContent-Type: application/json\r\nPostman-Token: edb389bd-a258-4eb3-969b-617de5b42334\r\nUser-Agent: PostmanRuntime/7.47.1\r\n\r\n", "stack": "goroutine 27 [running]:\nruntime/debug.Stack()\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/debug/stack.go:26 +0x5e\nweb_app/router.SetupRouter.GinRecovery.func3.1()\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:118 +0x4e9\npanic({0x1521ba0?, 0xc000034760?})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/panic.go:792 +0x132\ngithub.com/go-playground/validator/v10.(*Validate).parseFieldTagsRecursive(0xc0000aeb60, {0x1527c02?, 0x0?}, {0x1527bd7, 0x9}, {0x0, 0x0}, 0x0)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:299 +0xa28\ngithub.com/go-playground/validator/v10.(*Validate).extractStructCache(0xc0000aeb60, {0x1587580?, 0xc000238078?, 0xfbeede?}, {0x14f39f9, 0xd})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:156 +0x5c5\ngithub.com/go-playground/validator/v10.(*validate).validateStruct(0xc00028e240, {0x16e7388, 0x1b1e160}, {0x150c040?, 0xc000238078?, 0x2?}, {0x1587580?, 0xc000238078?, 0xc0002500b0?}, {0x16f21d8, ...}, ...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator.go:38 +0x17c\ngithub.com/go-playground/validator/v10.(*Validate).StructCtx(0xc0000aeb60, {0x16e7388, 0x1b1e160}, {0x150c040, 0xc000238078?})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:395 +0x430\ngithub.com/go-playground/validator/v10.(*Validate).Struct(...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:368\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).validateStruct(0x1ad5dc0, {0x150c040, 0xc000238078})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:83 +0x4b\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).ValidateStruct(0x1ad5dc0, {0x150c040, 0xc000238078?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:60 +0x13e\ngithub.com/gin-gonic/gin/binding.validate(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/binding.go:121\ngithub.com/gin-gonic/gin/binding.decodeJSON({0x1abf1dfb740?, 0xc00007e000?}, {0x150c040, 0xc000238078})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:55 +0x9c\ngithub.com/gin-gonic/gin/binding.jsonBinding.Bind({}, 0x18?, {0x150c040?, 0xc000238078?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:37 +0xd2\ngithub.com/gin-gonic/gin.(*Context).ShouldBindWith(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:752\ngithub.com/gin-gonic/gin.(*Context).ShouldBindJSON(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:712\nweb_app/controller.PostVoteController(0xc00025c000)\n\tE:/code/GoWorks/src/bluebell/controller/vote.go:17 +0x84\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00025c000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.JWTAuthMiddleware.func4(0xc00025c000)\n\tE:/code/GoWorks/src/bluebell/middlewares/auth.go:38 +0xe5\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00025c000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.GinRecovery.func3(0xc00025c000?)\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:129 +0x47\ngithub.com/gin-gonic/gin.(*Context).Next(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest(0xc00008ed00, 0xc00025c000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:644 +0x872\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP(0xc00008ed00, {0x16e6990, 0xc000246000}, 0xc00037e000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:600 +0x1aa\nnet/http.serverHandler.ServeHTTP({0x16e4970?}, {0x16e6990?, 0xc000246000?}, 0x6?)\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3301 +0x8e\nnet/http.(*conn).serve(0xc000124000, {0x16e7560, 0xc00002eb40})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:2102 +0x625\ncreated by net/http.(*Server).Serve in goroutine 1\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3454 +0x485\n"}
+2025-09-26T17:54:36.097+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T17:55:23.312+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:10:16.430+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:17:22.135+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:17:22.136+0800	ERROR	logger/logger.go:115	Recovery from panic	{"error": "Undefined validation function 'oneof 0 -1 1' on field 'Direction'", "request": "POST /api/v1/vote HTTP/1.1\r\nHost: localhost:8081\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate, br\r\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozNzc3NTcyMzc0NTgxMjQ4LCJ1c2VybmFtZSI6InVzZXJuYW1lIiwiZXhwIjoxNzg5ODk3NzY2LCJpc3MiOiJibHVlYmVsbCJ9.pPqq8DxhQMAorpbYewDOaLIya_iG_zNiE68s4Tm7oCc\r\nConnection: keep-alive\r\nContent-Length: 62\r\nContent-Type: application/json\r\nPostman-Token: 99866dff-8c7b-495e-abb6-9ca0c4e5ce0c\r\nUser-Agent: PostmanRuntime/7.48.0\r\n\r\n", "stack": "goroutine 66 [running]:\nruntime/debug.Stack()\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/debug/stack.go:26 +0x5e\nweb_app/router.SetupRouter.GinRecovery.func3.1()\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:118 +0x4e9\npanic({0xe61ba0?, 0xc000034760?})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/panic.go:792 +0x132\ngithub.com/go-playground/validator/v10.(*Validate).parseFieldTagsRecursive(0xc000454380, {0xe67c02?, 0x0?}, {0xe67bd7, 0x9}, {0x0, 0x0}, 0x0)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:299 +0xa28\ngithub.com/go-playground/validator/v10.(*Validate).extractStructCache(0xc000454380, {0xec7580?, 0xc000588180?, 0x8feede?}, {0xe339f9, 0xd})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:156 +0x5c5\ngithub.com/go-playground/validator/v10.(*validate).validateStruct(0xc00040c480, {0x1027388, 0x145e160}, {0xe4c040?, 0xc000588180?, 0x2?}, {0xec7580?, 0xc000588180?, 0xc0006140b0?}, {0x10321d8, ...}, ...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator.go:38 +0x17c\ngithub.com/go-playground/validator/v10.(*Validate).StructCtx(0xc000454380, {0x1027388, 0x145e160}, {0xe4c040, 0xc000588180?})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:395 +0x430\ngithub.com/go-playground/validator/v10.(*Validate).Struct(...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:368\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).validateStruct(0x1415dc0, {0xe4c040, 0xc000588180})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:83 +0x4b\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).ValidateStruct(0x1415dc0, {0xe4c040, 0xc000588180?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:60 +0x13e\ngithub.com/gin-gonic/gin/binding.validate(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/binding.go:121\ngithub.com/gin-gonic/gin/binding.decodeJSON({0x1f0fc3e0040?, 0xc000612080?}, {0xe4c040, 0xc000588180})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:55 +0x9c\ngithub.com/gin-gonic/gin/binding.jsonBinding.Bind({}, 0x18?, {0xe4c040?, 0xc000588180?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:37 +0xd2\ngithub.com/gin-gonic/gin.(*Context).ShouldBindWith(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:752\ngithub.com/gin-gonic/gin.(*Context).ShouldBindJSON(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:712\nweb_app/controller.PostVoteController(0xc00050e000)\n\tE:/code/GoWorks/src/bluebell/controller/vote.go:17 +0x84\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00050e000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.JWTAuthMiddleware.func4(0xc00050e000)\n\tE:/code/GoWorks/src/bluebell/middlewares/auth.go:38 +0xe5\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00050e000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.GinRecovery.func3(0xc00050e000?)\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:129 +0x47\ngithub.com/gin-gonic/gin.(*Context).Next(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest(0xc00008ed00, 0xc00050e000)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:644 +0x872\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP(0xc00008ed00, {0x1026990, 0xc0000001c0}, 0xc000442140)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:600 +0x1aa\nnet/http.serverHandler.ServeHTTP({0x1024970?}, {0x1026990?, 0xc0000001c0?}, 0x6?)\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3301 +0x8e\nnet/http.(*conn).serve(0xc0000c8000, {0x1027560, 0xc000522360})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:2102 +0x625\ncreated by net/http.(*Server).Serve in goroutine 1\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3454 +0x485\n"}
+2025-09-26T18:19:22.652+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T18:19:27.669+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:19:27.670+0800	ERROR	logger/logger.go:115	Recovery from panic	{"error": "Undefined validation function 'oneof 0 -1 1' on field 'Direction'", "request": "POST /api/v1/vote HTTP/1.1\r\nHost: localhost:8081\r\nAccept: */*\r\nAccept-Encoding: gzip, deflate, br\r\nAuthorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozNzc3NTcyMzc0NTgxMjQ4LCJ1c2VybmFtZSI6InVzZXJuYW1lIiwiZXhwIjoxNzg5ODk3NzY2LCJpc3MiOiJibHVlYmVsbCJ9.pPqq8DxhQMAorpbYewDOaLIya_iG_zNiE68s4Tm7oCc\r\nConnection: keep-alive\r\nContent-Length: 60\r\nContent-Type: application/json\r\nPostman-Token: ee30f40f-9d49-45c8-8cb2-089f920a7f11\r\nUser-Agent: PostmanRuntime/7.48.0\r\n\r\n", "stack": "goroutine 40 [running]:\nruntime/debug.Stack()\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/debug/stack.go:26 +0x5e\nweb_app/router.SetupRouter.GinRecovery.func3.1()\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:118 +0x4e9\npanic({0xc51be0?, 0xc00045b680?})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/runtime/panic.go:792 +0x132\ngithub.com/go-playground/validator/v10.(*Validate).parseFieldTagsRecursive(0xc000454380, {0xc508e6?, 0x0?}, {0xc508c2, 0x9}, {0x0, 0x0}, 0x0)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:299 +0xa28\ngithub.com/go-playground/validator/v10.(*Validate).extractStructCache(0xc000454380, {0xcb7580?, 0xc000008b10?, 0x6eeede?}, {0xc239f9, 0xd})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/cache.go:156 +0x5c5\ngithub.com/go-playground/validator/v10.(*validate).validateStruct(0xc000428c60, {0xe17388, 0x124e160}, {0xc3c040?, 0xc000008b10?, 0x2?}, {0xcb7580?, 0xc000008b10?, 0xc00010ead0?}, {0xe221d8, ...}, ...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator.go:38 +0x17c\ngithub.com/go-playground/validator/v10.(*Validate).StructCtx(0xc000454380, {0xe17388, 0x124e160}, {0xc3c040, 0xc000008b10?})\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:395 +0x430\ngithub.com/go-playground/validator/v10.(*Validate).Struct(...)\n\tE:/code/GoWorks/pkg/mod/github.com/go-playground/validator/v10@v10.20.0/validator_instance.go:368\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).validateStruct(0x1205dc0, {0xc3c040, 0xc000008b10})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:83 +0x4b\ngithub.com/gin-gonic/gin/binding.(*defaultValidator).ValidateStruct(0x1205dc0, {0xc3c040, 0xc000008b10?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/default_validator.go:60 +0x13e\ngithub.com/gin-gonic/gin/binding.validate(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/binding.go:121\ngithub.com/gin-gonic/gin/binding.decodeJSON({0x2166fa7c980?, 0xc000436c40?}, {0xc3c040, 0xc000008b10})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:55 +0x9c\ngithub.com/gin-gonic/gin/binding.jsonBinding.Bind({}, 0x18?, {0xc3c040?, 0xc000008b10?})\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/binding/json.go:37 +0xd2\ngithub.com/gin-gonic/gin.(*Context).ShouldBindWith(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:752\ngithub.com/gin-gonic/gin.(*Context).ShouldBindJSON(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:712\nweb_app/controller.PostVoteController(0xc00046e400)\n\tE:/code/GoWorks/src/bluebell/controller/vote.go:17 +0x84\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00046e400)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.JWTAuthMiddleware.func4(0xc00046e400)\n\tE:/code/GoWorks/src/bluebell/middlewares/auth.go:38 +0xe5\ngithub.com/gin-gonic/gin.(*Context).Next(0xc00046e400)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185 +0x2b\nweb_app/router.SetupRouter.GinRecovery.func3(0xc00046e400?)\n\tE:/code/GoWorks/src/bluebell/logger/logger.go:129 +0x47\ngithub.com/gin-gonic/gin.(*Context).Next(...)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/context.go:185\ngithub.com/gin-gonic/gin.(*Engine).handleHTTPRequest(0xc00008ed00, 0xc00046e400)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:644 +0x872\ngithub.com/gin-gonic/gin.(*Engine).ServeHTTP(0xc00008ed00, {0xe16990, 0xc0000001c0}, 0xc0002b8280)\n\tE:/code/GoWorks/pkg/mod/github.com/gin-gonic/gin@v1.10.1/gin.go:600 +0x1aa\nnet/http.serverHandler.ServeHTTP({0xe14970?}, {0xe16990?, 0xc0000001c0?}, 0x6?)\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3301 +0x8e\nnet/http.(*conn).serve(0xc000132120, {0xe17560, 0xc000113c20})\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:2102 +0x625\ncreated by net/http.(*Server).Serve in goroutine 1\n\tE:/code/GoWorks/pkg/mod/golang.org/toolchain@v0.0.1-go1.24.5.windows-amd64/src/net/http/server.go:3454 +0x485\n"}
+2025-09-26T18:24:03.241+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T18:24:22.781+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:24:22.781+0800	DEBUG	logic/vote.go:12	VoteForPost	{"userID": 3777572374581248, "postID": "6654308770648064", "direction": 1}
+2025-09-26T18:24:22.786+0800	ERROR	controller/vote.go:37	logic.VoteForPost失败	{"error": "超出投票允许时间"}
+2025-09-26T18:33:18.160+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:35:02.869+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T18:35:23.464+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T18:35:33.247+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T18:35:57.896+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T18:36:35.323+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:36:35.346+0800	ERROR	controller/post.go:27	logic.CreatePost失败	{"error": "WRONGTYPE Operation against a key holding the wrong kind of value"}
+2025-09-26T18:45:40.639+0800	INFO	logger/logger.go:75	/api/v1/post	{"status": 200, "method": "POST", "path": "/api/v1/post", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:48:35.131+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T18:48:35.131+0800	DEBUG	logic/vote.go:12	VoteForPost	{"userID": 3777572374581248, "postID": "7051131020644352", "direction": 1}
+2025-09-26T21:05:50.558+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:06:00.956+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:06:13.857+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:08:08.392+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:08:19.537+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:08:23.732+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:08:41.559+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:09:07.824+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:09:21.903+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:09:48.656+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:10:27.461+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:10:31.610+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:12:24.117+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:13:42.834+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:14:31.010+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:15:09.219+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:18:28.147+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:19:58.504+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-09-26T21:20:18.874+0800	INFO	logger/logger.go:75	/api/v1/vote	{"status": 200, "method": "POST", "path": "/api/v1/vote", "query": "", "ip": "::1", "user-agent": "PostmanRuntime/7.48.0", "errors": "", "cost": 0}
+2025-09-26T21:20:18.874+0800	DEBUG	logic/vote.go:12	VoteForPost	{"userID": 3777572374581248, "postID": "7051131020644352", "direction": 0}
+2025-10-08T16:20:19.514+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-10-08T16:44:09.886+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-10-08T16:50:57.096+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-10-08T16:51:24.191+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-10-08T16:52:40.654+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-10-08T16:52:45.236+0800	INFO	logger/logger.go:75	/api/v1/post2	{"status": 404, "method": "GET", "path": "/api/v1/post2", "query": "page=1&size=2&order=time", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-10-08T16:53:08.676+0800	INFO	logger/logger.go:75	/api/v1/post2	{"status": 404, "method": "GET", "path": "/api/v1/post2", "query": "page=1&size=2&order=time", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-10-08T16:55:39.789+0800	INFO	logger/logger.go:75	/api/v1/posts2	{"status": 200, "method": "GET", "path": "/api/v1/posts2", "query": "page=1&size=2&order=time", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-10-08T16:55:48.798+0800	INFO	logger/logger.go:75	/api/v1/posts2	{"status": 200, "method": "GET", "path": "/api/v1/posts2", "query": "page=1&size=2&order=time", "ip": "::1", "user-agent": "PostmanRuntime/7.47.1", "errors": "", "cost": 0}
+2025-10-09T17:25:41.208+0800	DEBUG	bluebell/main.go:39	logger初始化成功！
+2025-10-09T17:27:13.031+0800	INFO	logger/logger.go:75	/swagger/index.html	{"status": 200, "method": "GET", "path": "/swagger/index.html", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
+2025-10-09T17:27:13.083+0800	INFO	logger/logger.go:75	/swagger/swagger-ui.css	{"status": 200, "method": "GET", "path": "/swagger/swagger-ui.css", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
+2025-10-09T17:27:13.102+0800	INFO	logger/logger.go:75	/swagger/index.css	{"status": 200, "method": "GET", "path": "/swagger/index.css", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
+2025-10-09T17:27:13.102+0800	INFO	logger/logger.go:75	/swagger/swagger-ui-bundle.js	{"status": 200, "method": "GET", "path": "/swagger/swagger-ui-bundle.js", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
+2025-10-09T17:27:13.103+0800	INFO	logger/logger.go:75	/swagger/swagger-ui-standalone-preset.js	{"status": 200, "method": "GET", "path": "/swagger/swagger-ui-standalone-preset.js", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
+2025-10-09T17:27:13.104+0800	INFO	logger/logger.go:75	/swagger/swagger-initializer.js	{"status": 200, "method": "GET", "path": "/swagger/swagger-initializer.js", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
+2025-10-09T17:27:13.222+0800	INFO	logger/logger.go:75	/swagger/doc.json	{"status": 200, "method": "GET", "path": "/swagger/doc.json", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
+2025-10-09T17:27:13.269+0800	INFO	logger/logger.go:75	/swagger/favicon-32x32.png	{"status": 200, "method": "GET", "path": "/swagger/favicon-32x32.png", "query": "", "ip": "::1", "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0", "errors": "", "cost": 0}
