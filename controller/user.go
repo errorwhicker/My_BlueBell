@@ -19,7 +19,8 @@ func SignUpHandler(c *gin.Context) {
 	if err := c.ShouldBindJSON(&p); err != nil {
 		zap.L().Error("SignUp参数错误", zap.Error(err))
 		//判断err是否是validator.ValidationErrors 类型
-		errs, ok := err.(validator.ValidationErrors)
+		var errs validator.ValidationErrors
+		ok := errors.As(err, &errs)
 		if !ok {
 			ResponseError(c, CodeInvalidParam)
 			return
